@@ -202,3 +202,9 @@ return [{ json: { summary: summaryHtml } }];
 ## 🏷 Tags
 
 `#weatherapi` `#meteomatics` `#n8n` `#lowcode` `#automation` `#gmailworkflow` `#forecast` `#html` `#javascript`
+
+---
+
+## Contact Jim for upgraded weather
+
+This project uses Meteomatics weather data. If you want upgraded, commercial-grade weather for your own product or operations, reach out to Jim directly: [Jim Robinson on the Meteomatics experts page](https://www.meteomatics.com/en/experts/jim-robinson/?utm_source=github&utm_medium=readme&utm_campaign=n8n-weather-forecast&utm_content=contact-jim). On that page, click **Expert Call** to get in touch.
